@@ -10,7 +10,7 @@
 Generic open-source tools and apps. Use them, build them, change them.
 
 - [BuildGuide](https://github.com/LandinHaus/buildguide): interactive build guides for hardware (intro, parts checklist, wiring and tubing boards) from one JSON file. See the [docs and examples](https://landinhaus.github.io/buildguide/).
-- [ownpulse](https://github.com/LandinHaus/ownpulse): a self-hosted health app that keeps your health data on your own server.
+- [ownpulse](https://github.com/LandinHaus/ownpulse): a self-hosted wellbeing and self-tracking app that sets your wearable data against your own past.
 - [workflows](https://github.com/LandinHaus/workflows): reusable GitHub Actions workflows, CI conventions and caller templates.
 
 Logos: [LandinHaus/brand](https://github.com/LandinHaus/brand).
