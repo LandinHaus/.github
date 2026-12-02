@@ -1,0 +1,16 @@
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LandinHaus/brand/main/landinhaus/landinhaus-dark.svg">
+    <img src="https://raw.githubusercontent.com/LandinHaus/brand/main/landinhaus/landinhaus-light.svg" alt="LandinHaus" width="360">
+  </picture>
+</h1>
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-eikelandin-db61a2?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/eikelandin)
+
+Generic open-source tools and apps. Use them, build them, change them.
+
+- [BuildGuide](https://github.com/LandinHaus/buildguide): interactive build guides for hardware (intro, parts checklist, wiring and tubing boards) from one JSON file. See the [docs and examples](https://landinhaus.github.io/buildguide/).
+- [ownpulse](https://github.com/LandinHaus/ownpulse): a self-hosted health app that keeps your health data on your own server.
+- [workflows](https://github.com/LandinHaus/workflows): reusable GitHub Actions workflows, CI conventions and caller templates.
+
+Logos: [LandinHaus/brand](https://github.com/LandinHaus/brand).
