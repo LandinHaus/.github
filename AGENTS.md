@@ -11,7 +11,7 @@
 
 ## Repo rules
 
-- The files here are the defaults of every LandinHaus repository without its own: `SECURITY.md`, `.github/FUNDING.yml` and the issue templates in `.github/ISSUE_TEMPLATE/`. `profile/README.md` is the organization's public profile page. A change here reaches all of them.
+- The files here are the defaults of every LandinHaus repository without its own: `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`, `.github/FUNDING.yml`, `.github/pull_request_template.md` and the issue templates in `.github/ISSUE_TEMPLATE/`. `profile/README.md` is the organization's public profile page. A change here reaches all of them.
 
 ## Every change considers
 
