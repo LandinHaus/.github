@@ -15,4 +15,4 @@ Report it privately, never as a public issue or discussion:
 
 The maintainers answer in the advisory and publish it with the fix.
 
-The maintainers give a first answer within 14 days of the report. A confirmed vulnerability is fixed in a release within 90 days of the report, and the disclosure date is agreed with the reporter.
+The maintainers agree the disclosure date with the reporter.
