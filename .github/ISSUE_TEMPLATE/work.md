@@ -1,19 +1,26 @@
 ---
 name: Work item
-about: A change to make or a question to research.
+about: A goal to build, in the goal format CedarLoom agents file.
 labels: cl:triage
 ---
 
-<!-- First line: the outcome wanted, or the question to answer, in one sentence. -->
+**Goal:** <!-- the result wanted, in one to three sentences -->
 
-## Context
+**Why:** <!-- the problem or the reason now; delete this line when there is none -->
 
-<!-- Why it matters, what is known, links. For research: the sources to read. -->
+**Done when:**
+- <!-- checks that show it is done, one per item -->
 
-## Done when
+**Size:** <!-- S, M or L (L splits into several cards) -->
 
-<!-- One check per line that someone can run or see. For research: where the report goes and what it holds. -->
+**Approach:**
 
-## Out of scope
+- <!-- the planned way, one step or decision per item; delete this block when there is none -->
 
-<!-- Delete this heading when nothing needs excluding. -->
+**Not in scope:**
+
+- <!-- what this does not cover; delete this block when there is none -->
+
+**Links:**
+
+- <!-- related issues, pull requests and documents with what each is; delete this block when there is none -->
