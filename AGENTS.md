@@ -12,6 +12,7 @@
 ## Repo rules
 
 - The files here are the defaults of every LandinHaus repository without its own: `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`, `.github/FUNDING.yml`, `.github/pull_request_template.md` and the issue templates in `.github/ISSUE_TEMPLATE/`. `profile/README.md` is the organization's public profile page. A change here reaches all of them.
+- `.github/pull_request_template.md` and `.github/ISSUE_TEMPLATE/` come from `templates/community/` of LandinHaus/workflows: change them there and sync them here with its `scripts/sync-community.sh`.
 
 ## Every change considers
 
