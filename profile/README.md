@@ -12,8 +12,8 @@ LandinHaus makes general-purpose open-source tools and apps. Use them, build the
 ## Projects
 
 - [BuildGuide](https://landinhaus.github.io/buildguide/) turns one data file into a parts checklist with wiring and tubing diagrams for hardware build docs ([source](https://github.com/LandinHaus/buildguide)).
-- [healthlog-extensions](https://github.com/LandinHaus/healthlog-extensions) adds what a self-hosted [HealthLog](https://github.com/MBombeck/HealthLog) lacks, through its documented interfaces. It is not a medical device.
-- [sure-extensions](https://github.com/LandinHaus/sure-extensions) runs beside a self-hosted [Sure](https://github.com/we-promise/sure) and adds what a German household needs, such as bank imports and reimbursement tasks.
+- [Workflows](https://github.com/LandinHaus/workflows) are shared GitHub Actions workflows with pull-request gates, CodeQL, release-please and Pages deploys, called by commit SHA from every repository.
+- [Handbook](https://github.com/LandinHaus/handbook) is the engineering handbook: architecture principles, the stack per concern and the decisions behind it, testing, CI and agent practices.
 
 Each project's README or site covers how to install and use it.
 
@@ -23,4 +23,4 @@ Read the [contributing guide](https://github.com/LandinHaus/.github/blob/main/CO
 
 ## Maintainer
 
-[eikelandin](https://github.com/eikelandin) of [PiMetry](https://pimetry.de/) maintains LandinHaus, and also [CedarLoom](https://github.com/CedarLoom), [RangeFoundry](https://github.com/RangeFoundry) and [Filamend](https://github.com/filamend).
+[Eike Landin](https://github.com/eikelandin) maintains LandinHaus, and also [CedarLoom](https://github.com/CedarLoom), [RangeFoundry](https://github.com/RangeFoundry) and [Filamend](https://github.com/filamend).
