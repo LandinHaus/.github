@@ -20,7 +20,3 @@ Each project's README or site covers how to install and use it.
 ## Contribute
 
 Read the [contributing guide](https://github.com/LandinHaus/.github/blob/main/CONTRIBUTING.md) before you open a pull request, and the [support page](https://github.com/LandinHaus/.github/blob/main/SUPPORT.md) when you need help. Report a vulnerability as the [security policy](https://github.com/LandinHaus/.github/blob/main/SECURITY.md) describes. Every project follows the [code of conduct](https://github.com/LandinHaus/.github/blob/main/CODE_OF_CONDUCT.md).
-
-## Maintainer
-
-[Eike Landin](https://github.com/eikelandin) maintains LandinHaus, and also [CedarLoom](https://github.com/CedarLoom), [RangeFoundry](https://github.com/RangeFoundry) and [Filamend](https://github.com/filamend).
