@@ -1,13 +1,8 @@
 ## Commands
 
 - No build or install: the repository holds Markdown and YAML only.
-- Changed-files check, before every push: `typos`, and `actionlint` when a file under `.github/workflows/` changed. CI (`.github/workflows/ci.yml`) runs the shared gates of LandinHaus/workflows.
-
-<!-- cedarloom start -->
-- Before every push, after your last edit: run the changed-files check that Commands names. Never use `--no-verify`.
-- Repo rules names what is critical or elevated here beyond the generic risk classes.
-- Every change keeps the targets under Every change considers working. Before changing an area with a footgun doc, read that doc.
-<!-- cedarloom end -->
+- Changed-files check, before every push and after your last edit: `typos`, and `actionlint` when a file under `.github/workflows/` changed. CI (`.github/workflows/ci.yml`) runs the shared gates of LandinHaus/workflows.
+- Never use `--no-verify`.
 
 ## Repo rules
 
@@ -16,7 +11,7 @@
 
 ## Every change considers
 
-- The organization profile on GitHub, in light and dark mode (the `<picture>` logo of `profile/README.md`).
+- The organization profile on GitHub still works in light and dark mode (the `<picture>` logo of `profile/README.md`).
 
 ## Pointers
 
